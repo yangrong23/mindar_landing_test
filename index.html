@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mindar - 中文分析场景宣传页</title>
+    <title>Mindar — 咨询与分析场景</title>
     <meta
       name="description"
-      content="面向咨询、分析与研究型工作者的中文宣传页，展示如何更快形成可信判断，并沉淀为高层预读、客户简报与决策说明等正式成果。"
+      content="面向咨询、战略、市场与行业分析工作者。更快框定问题、稳住判断、交付客户简报、高层预读与决策备忘录。"
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
@@ -17,32 +17,43 @@
           <span class="brand-mark">M</span>
           <div>
             <strong>Mindar</strong>
-            <p>分析场景宣传页</p>
+            <p>咨询与分析</p>
           </div>
         </div>
         <nav>
-          <a href="#audience">适合谁</a>
-          <a href="#plaza">知识库广场</a>
+          <a href="#pain-matrix">痛点</a>
           <a href="#workflow">工作流</a>
-          <a href="#apply">申请示例</a>
+          <a href="#compare">对比</a>
+          <a href="#cta">开始使用</a>
         </nav>
       </header>
 
       <section class="hero">
         <div class="hero-copy">
-          <span class="hero-badge">面向咨询、分析、战略与研究型内容工作者</span>
-          <h1>更快形成可信判断，并把它变成别人愿意读、愿意信、愿意据此对齐的高质量产出。</h1>
+          <span class="hero-badge">行业 · 市场 · 战略分析</span>
+          <h1>陌生议题、明天交稿——先在证据堆里框住问题</h1>
           <p>
-            Mindar 适合那些需要在短时间内吃透一个陌生市场、持续跟进变化，并最终输出客户简报、高层预读、战略备忘录、决策说明等正式成果的人。它不只是帮你看资料，而是帮你更快抓住结构、稳住判断、产出更有说服力的表达。
+            把行业报告、公司动向、专家观点与竞品信号，转成客户简报、高层预读、对比表与战略备忘录——有据可查，经得起现场追问。
           </p>
+          <div class="insight-ticker" aria-live="polite">
+            <span class="insight-ticker-label">真实场景</span>
+            <p class="insight-ticker-text" id="insight-text">客户周五要开会——周三还没有问题边界</p>
+          </div>
+          <div class="source-strip">
+            <span>行业报告</span>
+            <span>公司动态</span>
+            <span>专家观点</span>
+            <span>竞品信号</span>
+            <span>监管文件</span>
+          </div>
           <div class="hero-actions">
-            <a class="button button-primary" href="#apply">申请查看示例流程</a>
-            <a class="button button-secondary" href="#outputs">查看能交付什么</a>
+            <a class="button button-primary" href="#cta">试用 Mindar</a>
+            <a class="button button-secondary" href="#workflow">查看工作流</a>
           </div>
           <div class="chip-row">
-            <span class="chip">更快进入问题</span>
-            <span class="chip">在变化中维持判断</span>
-            <span class="chip">高可信表达产出</span>
+            <span class="chip">更快框定</span>
+            <span class="chip">判断持续更新</span>
+            <span class="chip">可信表达交付</span>
           </div>
         </div>
 
@@ -50,13 +61,13 @@
           <div class="panel-card panel-dark">
             <div class="panel-title">
               <span>市场结构视图</span>
-              <em>Structure</em>
+              <em>Frame</em>
             </div>
             <div class="mini-grid">
-              <div class="mini-tile">AI 基础设施</div>
-              <div class="mini-tile">垂直应用</div>
-              <div class="mini-tile">临床工作流</div>
-              <div class="mini-tile">数据层与集成层</div>
+              <div class="mini-tile">问题边界</div>
+              <div class="mini-tile">关键玩家</div>
+              <div class="mini-tile">驱动因素</div>
+              <div class="mini-tile">待验证假设</div>
             </div>
           </div>
 
@@ -67,9 +78,9 @@
                 <em>Signals</em>
               </div>
               <ul class="signal-list">
-                <li>垂直工具赛道出现新的价格压力</li>
-                <li>医院采购更偏向工作流导向型供应商</li>
-                <li>围绕落地部署的招聘信号显著增加</li>
+                <li>定价策略出现新压力</li>
+                <li>企业级招聘信号显著增加</li>
+                <li>两条信息可能改变上周判断</li>
               </ul>
             </div>
             <div class="panel-card panel-accent">
@@ -77,245 +88,303 @@
                 <span>可直接共享的判断摘要</span>
                 <em>Brief</em>
               </div>
-              <p>市场正向工作流导向型产品集中。价格竞争在加剧，但真正拉开差距的，正在变成落地深度与组织嵌入能力。</p>
+              <p>建议优先进入高预算细分赛道。价格竞争在加剧，但拉开差距的正在变成落地深度与组织嵌入能力。</p>
             </div>
           </div>
 
           <div class="stats-row">
             <div class="stat-card">
-              <span>看清结构</span>
-              <p>更快看懂一个市场、主题或公司集合的关键骨架</p>
+              <span>更快框定</span>
+              <p>把陌生市场拆成边界、玩家、变量、风险与下一步问题</p>
             </div>
             <div class="stat-card">
-              <span>跟住变化</span>
-              <p>持续追踪真正会改变判断的信号，而不是被噪音带走</p>
+              <span>判断持续更新</span>
+              <p>新信息落地时立刻分辨：噪音、支持证据，还是打破假设</p>
             </div>
             <div class="stat-card">
-              <span>形成产出</span>
-              <p>用更强的结构基础生成更严谨、更能服人的成果物</p>
+              <span>可信表达交付</span>
+              <p>转成别人能快速扫读、追问、复用的正式成果</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="audience" class="content-section">
+      <section id="pain-matrix" class="content-section">
         <div class="section-header">
-          <p class="section-eyebrow">适合谁使用</p>
-          <h2>给那些必须在复杂信息里迅速形成可信判断的人</h2>
-          <p>适合那些需要快速理解复杂议题、持续跟进变化、并把自己的判断转化成别人能快速采纳的正式成果的人。</p>
+          <p class="section-eyebrow section-eyebrow-rose">痛点分析</p>
+          <h2>这些场景，是否似曾相识？</h2>
+          <p>不是泛泛的「信息太多」——而是咨询与分析流程里，真正会断掉的具体时刻。</p>
         </div>
-        <div class="card-grid three">
-          <article class="info-card">咨询顾问与战略团队：在客户沟通、项目启动、内部评审之前，迅速吃透一个新市场或新主题。</article>
-          <article class="info-card info-card-dark">分析师与市场情报岗位：持续跟进公司、赛道与信号变化，又不想每周都从头重建一次背景。</article>
-          <article class="info-card">研究驱动型从业者与内容创作者：希望让自己的观点、建议与公开表达背后有更强的结构与证据支撑。</article>
-        </div>
-      </section>
 
-      <section id="plaza" class="content-section">
-        <div class="section-header">
-          <p class="section-eyebrow">知识库广场应该怎么分类</p>
-          <h2>不要按功能环节分类，而要按用户正在做的真实任务场景分类</h2>
-          <p>对这类用户来说，更有效的不是按功能环节分类，因为一次真实工作通常会跨越理解、跟踪、比较和输出多个环节。更适合的方式，是按他们最常见、彼此区分清楚的任务场景来组织，让用户先认出自己正在做哪类工作。</p>
-        </div>
-        <div class="scenario-layout">
-          <article class="scenario-card">
-            <div class="scenario-top">
-              <div>
-                <h3>新项目 / 新议题快速入场</h3>
-                <p>适合刚接到新项目、第一次研究某个行业、公司或主题，需要尽快建立基本判断的时候。</p>
-              </div>
-              <span class="scenario-icon">01</span>
-            </div>
-            <div class="chip-row">
-              <span class="chip chip-light">市场结构</span>
-              <span class="chip chip-light">关键玩家</span>
-              <span class="chip chip-light">入门判断框架</span>
-            </div>
-            <div class="source-list">
-              <div class="source-item">行业概览库</div>
-              <div class="source-item">赛道结构库</div>
-              <div class="source-item">头部公司基础档案</div>
-            </div>
+        <div class="phase-grid">
+          <article class="phase-card">
+            <p class="phase-label">会前</p>
+            <h3>48 小时要开会——读了很多资料，客户仍无法追问你的观点</h3>
+            <ul class="phase-list">
+              <li>陌生赛道冷启动</li>
+              <li>客户预读 / 会前材料</li>
+            </ul>
           </article>
-
-          <article class="scenario-card scenario-card-dark">
-            <div class="scenario-top">
-              <div>
-                <h3>长期赛道 / 公司覆盖跟踪</h3>
-                <p>适合长期覆盖一个赛道、公司群或主题，需要持续更新判断，而不是每周都重做背景研究的时候。</p>
-              </div>
-              <span class="scenario-icon">02</span>
-            </div>
-            <div class="chip-row">
-              <span class="chip chip-dark">持续跟踪</span>
-              <span class="chip chip-dark">关键变化</span>
-              <span class="chip chip-dark">判断更新</span>
-            </div>
-            <div class="source-list">
-              <div class="source-item">公司动态追踪库</div>
-              <div class="source-item">竞争信号库</div>
-              <div class="source-item">政策与供需变化追踪库</div>
-            </div>
+          <article class="phase-card">
+            <p class="phase-label">会中</p>
+            <h3>「这个数字从哪来？」——全场等你翻标签页，而不是打开出处</h3>
+            <ul class="phase-list">
+              <li>现场被追问出处</li>
+            </ul>
           </article>
-
-          <article class="scenario-card">
-            <div class="scenario-top">
-              <div>
-                <h3>客户 / 管理层决策支持</h3>
-                <p>适合要把分析整理成客户简报、高层预读、决策说明或内部战略讨论材料的时候。</p>
-              </div>
-              <span class="scenario-icon">03</span>
-            </div>
-            <div class="chip-row">
-              <span class="chip chip-light">正式交付</span>
-              <span class="chip chip-light">管理层表达</span>
-              <span class="chip chip-light">决策支持</span>
-            </div>
-            <div class="source-list">
-              <div class="source-item">客户简报模板库</div>
-              <div class="source-item">高层预读案例库</div>
-              <div class="source-item">决策备忘录与对比矩阵模板</div>
-            </div>
-          </article>
-
-          <article class="scenario-card">
-            <div class="scenario-top">
-              <div>
-                <h3>观点研究 / 对外内容生产</h3>
-                <p>适合研究驱动型创作者、分析写作者或专家型内容团队，需要把复杂信息加工成有洞察的公开表达时使用。</p>
-              </div>
-              <span class="scenario-icon">04</span>
-            </div>
-            <div class="chip-row">
-              <span class="chip chip-light">观点表达</span>
-              <span class="chip chip-light">内容加工</span>
-              <span class="chip chip-light">研究型创作</span>
-            </div>
-            <div class="source-list">
-              <div class="source-item">主题研究素材库</div>
-              <div class="source-item">专家提示词模板库</div>
-              <div class="source-item">长文与脚本表达模板</div>
-            </div>
+          <article class="phase-card">
+            <p class="phase-label">会后</p>
+            <h3>每条新闻都像紧急——却说不清建议是否已被打破</h3>
+            <ul class="phase-list">
+              <li>判断维护</li>
+              <li>周度覆盖节奏</li>
+              <li>领导层 / 决策会</li>
+              <li>RFP / BD 行业观点</li>
+            </ul>
           </article>
         </div>
-      </section>
 
-      <section class="content-section">
-        <div class="section-header">
-          <p class="section-eyebrow">为什么这件事难</p>
-          <h2>真正难的不是搜集资料，而是形成别人愿意依赖的判断</h2>
-          <p>信息越来越多，但高质量分析工作真正稀缺的，是把复杂输入组织成能支撑决策和共识的表达。</p>
-        </div>
-        <div class="card-grid three">
-          <article class="info-card">关键信息散落在太多来源里，但大部分最终都没有被整理成可持续复用的理解框架。</article>
-          <article class="info-card">很多工作之所以不断重复，不是因为搜不到资料，而是因为难以同时保住结构、上下文与变化脉络。</article>
-          <article class="info-card">真正的优势不是掌握更多信息，而是更快形成可信判断，并用别人能迅速理解和接受的方式表达出来。</article>
+        <div class="table-shell">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>工作时刻</th>
+                <th>典型触发</th>
+                <th>今天哪里断掉</th>
+                <th class="col-mindar">用 Mindar</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>陌生赛道冷启动</strong></td>
+                <td>新任务落在陌生市场——48 小时后客户或领导层要开会，没有现成资料库</td>
+                <td>读三天报告仍没有市场边界、初步观点与讨论顺序</td>
+                <td class="col-mindar">AI View 搭行业框架与市场地图；广场行业包几小时内启动语料库</td>
+              </tr>
+              <tr>
+                <td><strong>客户预读 / 会前材料</strong></td>
+                <td>八页客户背景要交——会议室期待的是问题，不是叙事篇幅</td>
+                <td>材料好看，但建议、风险假设与待决问题被埋没或缺失</td>
+                <td class="col-mindar">框定 → 关键变量 → 客户预读技能；假设表与十条讨论问题优先</td>
+              </tr>
+              <tr>
+                <td><strong>现场被追问出处</strong></td>
+                <td>客户或领导：「这个数字从哪来？」</td>
+                <td>翻邮件、共享盘与浏览器标签——可信度在等待中流失</td>
+                <td class="col-mindar">引用芯片一键打开行业报告或公告原文——反证同样一步可达</td>
+              </tr>
+              <tr>
+                <td><strong>判断维护</strong></td>
+                <td>竞品定价、产品页或招聘信号一夜变化</td>
+                <td>说不清上周观点是否仍成立——全文重写还是漏掉打破假设的那条</td>
+                <td class="col-mindar">OpenClaw 观察清单 → 变化简报；假设卡显示支持与反证如何变化</td>
+              </tr>
+              <tr>
+                <td><strong>周度覆盖节奏</strong></td>
+                <td>20 个标的观察清单——周一开盘前要交简报</td>
+                <td>标题贴进 Word，没有按对既有判断的影响排序</td>
+                <td class="col-mindar">定时 Agent 跑出 5 条最相关信号；噪音不进草稿</td>
+              </tr>
+              <tr>
+                <td><strong>领导层 / 决策会</strong></td>
+                <td>进入、试点还是等待——今晚评审，备忘录要两分钟能扫完</td>
+                <td>建议藏在第六页；支持与反证对审批人不可见</td>
+                <td class="col-mindar">决策备忘录技能——建议置顶、权衡写清、附录可下钻引用</td>
+              </tr>
+              <tr>
+                <td><strong>RFP / BD 行业观点</strong></td>
+                <td>48 小时要客户 pitch——需要可信行业结构与差异化角度</td>
+                <td>通用聊天工具的市场概述；没有客户专属证据或可复用行业包</td>
+                <td class="col-mindar">广场行业起步包 + 范围库；观点大纲技能搭结构——你补客户证据</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
 
       <section id="workflow" class="content-section workflow-section">
         <div class="section-header">
-          <p class="section-eyebrow">它如何支持这类工作</p>
-          <h2>从理解到判断，再到表达</h2>
-          <p>真正的价值，发生在复杂信息不再只是资料堆，而是开始支撑一条更清晰的路径：从理解，到判断，再到表达。</p>
+          <p class="section-eyebrow section-eyebrow-violet">如何运转</p>
+          <h2>一个资料库 · 三步走</h2>
+          <p>更快框定 · 判断持续更新 · 可信表达交付</p>
         </div>
-        <div class="workflow-grid">
-          <article class="workflow-card">
-            <span class="workflow-step">1</span>
-            <h3>从真实问题域出发</h3>
-            <p>不是从一堆互不相连的文件开始，而是直接从你要理解的市场、主题、公司集合或议题切入。</p>
+
+        <div class="workflow-stages">
+          <article class="workflow-stage">
+            <div class="workflow-visual workflow-visual-intake">
+              <div class="wf-card">
+                <span class="wf-tag">通用信息卡</span>
+                <p>企业席位定价 · FY24 基准</p>
+              </div>
+              <div class="wf-card wf-card-accent">
+                <span class="wf-tag">行业主题卡</span>
+                <p>垂直 SaaS · 中端市场 GTM</p>
+              </div>
+              <div class="wf-card">
+                <span class="wf-tag">公司情报卡</span>
+                <p>竞品 A · 定价变化 + 企业 AE 扩招</p>
+              </div>
+            </div>
+            <div class="workflow-copy">
+              <div class="workflow-head">
+                <span class="workflow-num workflow-num-sky">1</span>
+                <div>
+                  <p class="workflow-phase">Intake · 摄入</p>
+                  <h3>更快框定</h3>
+                </div>
+              </div>
+              <p class="workflow-line">把陌生市场拆成边界、玩家、变量、风险，以及下一步要追的问题。</p>
+              <p class="workflow-hook">周二接到新任务。周五客户要开会。</p>
+            </div>
           </article>
-          <article class="workflow-card">
-            <span class="workflow-step">2</span>
-            <h3>先搭出清晰的分析结构</h3>
-            <p>把散乱输入转成可工作的框架，例如市场地图、公司集合、驱动因素树、竞争对比矩阵，让关键关系尽早变得可见。</p>
+
+          <article class="workflow-stage workflow-stage-reverse">
+            <div class="workflow-visual workflow-visual-judgment">
+              <div class="wf-hypothesis">
+                <span class="wf-hypothesis-support">支持</span>
+                <span class="wf-hypothesis-counter">反证</span>
+                <span class="wf-hypothesis-gap">缺口</span>
+              </div>
+              <div class="wf-signal-row">
+                <span class="wf-signal wf-signal-hot">打破假设</span>
+                <span class="wf-signal">噪音</span>
+                <span class="wf-signal">支持</span>
+              </div>
+            </div>
+            <div class="workflow-copy">
+              <div class="workflow-head">
+                <span class="workflow-num workflow-num-violet">2</span>
+                <div>
+                  <p class="workflow-phase">Judgment · 判断</p>
+                  <h3>判断持续更新</h3>
+                </div>
+              </div>
+              <p class="workflow-line">新信息落地时，立刻知道：噪音、支持证据，还是打破假设。</p>
+              <p class="workflow-hook">明天要交简报。关键信号一夜变化。</p>
+            </div>
           </article>
-          <article class="workflow-card">
-            <span class="workflow-step">3</span>
-            <h3>在变化到来时延续判断</h3>
-            <p>追踪新证据、公司动作、定价变化、赛道迁移与未决问题，同时保留当前判断背后的逻辑链路。</p>
-          </article>
-          <article class="workflow-card">
-            <span class="workflow-step">4</span>
-            <h3>输出成别人能直接使用的成果</h3>
-            <p>使用更贴近真实工作交付物的模板，把内容沉淀为客户简报、高层预读、战略备忘录、决策说明、市场摘要与对比表。</p>
+
+          <article class="workflow-stage">
+            <div class="workflow-visual workflow-visual-delivery">
+              <div class="wf-deliverables">
+                <span>客户预读</span>
+                <span>决策备忘录</span>
+                <span>竞品矩阵</span>
+                <span>周度观察</span>
+                <span>变化简报</span>
+                <span>观点大纲</span>
+              </div>
+            </div>
+            <div class="workflow-copy">
+              <div class="workflow-head">
+                <span class="workflow-num workflow-num-emerald">3</span>
+                <div>
+                  <p class="workflow-phase">Delivery · 交付</p>
+                  <h3>可信表达交付</h3>
+                </div>
+              </div>
+              <p class="workflow-line">把分析转成别人能扫读、追问、复用的正式成果。</p>
+              <p class="workflow-hook">今晚决策会——两分钟要扫完你的建议。</p>
+            </div>
           </article>
         </div>
       </section>
 
-      <section id="outputs" class="content-section">
+      <section id="compare" class="content-section">
         <div class="section-header">
-          <p class="section-eyebrow">最终希望交付什么</p>
-          <h2>最终交付的，不是一次总结，而是一套更可信的输出能力</h2>
-          <p>面向真实工作成果去设计结构、模版和表达，让内容更快进入可共享、可采纳、可复用的状态。</p>
+          <p class="section-eyebrow">能力对比</p>
+          <h2>为什么咨询与分析团队选择 Mindar</h2>
+          <p>能力级对比——不是功能清单营销。</p>
         </div>
-        <div class="card-grid three">
-          <article class="info-card">
-            <h3>更锋利的问题框定</h3>
-            <p>在工作变乱之前，先搭出更强的起始结构来理解市场、议题与竞争格局，例如市场地图、公司集合、驱动因素树、赛道框架。</p>
-          </article>
-          <article class="info-card">
-            <h3>高可信的专业表达</h3>
-            <p>围绕资深顾问和分析师真实使用的表达方式来组织内容，包括如何界定问题、筛出关键变量、比较方案，并写成客户简报、决策备忘录或高层预读，让别人快速扫读也能建立信任。</p>
-          </article>
-          <article class="info-card">
-            <h3>更顺畅的工作节奏</h3>
-            <p>减少反复收集、反复改框架的低效动作，让输入、判断与最终成果之间形成更连续的工作流，例如汇报稿、矩阵视图、备忘录等。</p>
-          </article>
+        <div class="table-shell">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>能力维度</th>
+                <th>传统工具</th>
+                <th class="col-mindar">Mindar</th>
+                <th>通用 AI 聊天</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>判断上下文</strong></td>
+                <td>假设散落在个人笔记与幻灯片里</td>
+                <td class="col-mindar">假设卡、结论版本与开放问题持久保存在资料库</td>
+                <td>每次对话后上下文重置</td>
+              </tr>
+              <tr>
+                <td><strong>公开信号摄入</strong></td>
+                <td>手动刷新新闻与公司站点标签页</td>
+                <td class="col-mindar">OpenClaw 按观察清单定时抓取并归一为来源卡</td>
+                <td>一次性网页回答，没有持续观察</td>
+              </tr>
+              <tr>
+                <td><strong>交付可信度</strong></td>
+                <td>可信度取决于谁写的材料</td>
+                <td class="col-mindar">每条论断可引用来源；反证始终可见</td>
+                <td>语气自信，证据不可追溯</td>
+              </tr>
+              <tr>
+                <td><strong>冷启动速度</strong></td>
+                <td>三天拼背景才能形成可讨论的观点</td>
+                <td class="col-mindar">行业起步包 + 问题地图，几小时而非几天</td>
+                <td>泛泛市场概述，没有决策框架</td>
+              </tr>
+              <tr>
+                <td><strong>更新闭环</strong></td>
+                <td>一有新闻就重写整份备忘录</td>
+                <td class="col-mindar">只浮现改变既有判断的信号</td>
+                <td>从头再问一遍同样的问题</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
 
-      <section class="content-section faq-section">
-        <div class="section-header">
-          <p class="section-eyebrow">用户最先会问的问题</p>
-          <h2>这些问题，也是最值得测试的核心语义入口</h2>
-          <p>可以直接用于 SEO、AEO、广告文案和社媒发帖，把用户真实会搜索和会问的话放进页面结构里。</p>
-        </div>
-        <div class="faq-list">
-          <article class="faq-card">
-            <h3>它最适合哪些人？</h3>
-            <p>最适合那些需要快速看懂一个市场、持续跟进变化，并把判断写成清晰建议、正式简报或战略读稿的人。</p>
-          </article>
-          <article class="faq-card">
-            <h3>它更适合一次性研究，还是持续性工作？</h3>
-            <p>更大的价值在持续性工作里。一次性研究当然也有帮助，但大多数分析流程真正容易断裂的地方，是长期无法维持结构与上下文。</p>
-          </article>
-          <article class="faq-card">
-            <h3>它和通用 AI 总结工具有什么不同？</h3>
-            <p>目标不只是回答问题，而是帮助你形成更强的判断，在变化中稳住逻辑，并最终写成更易读、更有说服力、更具可信度的正式成果。</p>
-          </article>
-          <article class="faq-card">
-            <h3>最适合在这里产出的成果有哪些？</h3>
-            <p>最自然的成果包括客户简报、高层预读、战略备忘录、决策说明、竞争对比矩阵、市场地图、信号追踪和对比视图。</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="apply" class="content-section cta-section">
-        <div class="cta-card">
-          <div class="cta-copy">
-            <p class="section-eyebrow">申请查看示例流程</p>
-            <h2>让这套方式对准你真实要交付的场景</h2>
-            <p>告诉我们你在做哪一类分析，我们会结合你的场景，展示这套方式如何支持你真正需要交付的成果，无论是客户简报、战略备忘录、市场摘要还是决策说明。</p>
+      <section id="cta" class="content-section cta-section">
+        <div class="cta-dark">
+          <h2>交付经得起追问的判断——并能追溯到证据</h2>
+          <div class="prompt-box">
+            <p id="starter-prompt">
+              仅基于本资料库来源：框定一份 48 小时市场进入预读——问题地图、三条初步结论、十条开放问题，以及带引用的客户安全执行摘要。
+            </p>
           </div>
-          <form class="cta-form">
-            <label>
-              <span>你的工作类型是什么？</span>
-              <input type="text" placeholder="例如咨询、战略、行业研究、研究型内容分析等" />
-            </label>
-            <label>
-              <span>你当前想理解什么？</span>
-              <input type="text" placeholder="例如某个市场、公司集合、趋势变化或复杂议题" />
-            </label>
-            <label>
-              <span>你最后需要交付什么？</span>
-              <input type="text" placeholder="例如客户简报、高层预读、战略备忘录、市场摘要等" />
-            </label>
-            <button type="button" class="button button-primary button-full">提交申请</button>
-          </form>
+          <div class="cta-actions">
+            <button type="button" class="button button-ghost" id="copy-prompt">复制示例提示词</button>
+            <a class="button button-primary" href="https://mindar.ai/web">开始使用</a>
+          </div>
         </div>
       </section>
     </main>
+
+    <script>
+      const insights = [
+        "客户周五要开会——周三还没有问题边界",
+        "会上被追问出处——十二个标签页找不到原文",
+        "竞品一夜变阵——上周建议还成立吗？",
+        "周一要交简报——十七条新闻只有两条重要",
+        "48 小时要行业观点——需要结构，不是又一篇摘要",
+      ];
+      let insightIndex = 0;
+      const insightEl = document.getElementById("insight-text");
+      setInterval(() => {
+        insightIndex = (insightIndex + 1) % insights.length;
+        insightEl.textContent = insights[insightIndex];
+      }, 4200);
+
+      document.getElementById("copy-prompt").addEventListener("click", async () => {
+        const text = document.getElementById("starter-prompt").textContent.trim();
+        try {
+          await navigator.clipboard.writeText(text);
+          document.getElementById("copy-prompt").textContent = "已复制";
+          setTimeout(() => {
+            document.getElementById("copy-prompt").textContent = "复制示例提示词";
+          }, 2000);
+        } catch {
+          document.getElementById("copy-prompt").textContent = "请手动复制";
+        }
+      });
+    </script>
   </body>
 </html>
-
